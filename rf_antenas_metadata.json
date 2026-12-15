@@ -1,0 +1,21 @@
+{
+  "features": [
+    "f_res_corr_Hz",
+    "df_ref_MHz",
+    "P_mean_dB",
+    "P_peak_dB",
+    "deltaP_dB",
+    "nvec_accum"
+  ],
+  "use_only_diag": true,
+  "data_dir": "C:\\Users\\marto\\OneDrive\\Escritorio\\tesis antenas simuladas\\tesisentrenamiento\\entrenamiento\\datasets_csv",
+  "n_rows": 46,
+  "classes": {
+    "CONECTOR_DEFECTUOSO": 10,
+    "FALLA_CORROSION": 10,
+    "DESPLAZADA_EN_FRECUENCIA": 9,
+    "FALLA_FUERA_DE_BANDA": 9,
+    "OK_N78": 8
+  },
+  "model_path": "C:\\Users\\marto\\OneDrive\\Escritorio\\tesis antenas simuladas\\tesisentrenamiento\\modelos_guardados\\modelos inalambricos\\rf_antenas.pkl"
+}
